@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Tests
+tests/
+test.py
+
+# Model checkpoints
+train/saved/
+*.ckpt
+*.pt
+*.bin
+
+# Data
+data/
+
+# OS
+.DS_Store
+Thumbs.db
